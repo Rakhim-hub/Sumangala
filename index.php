@@ -64,8 +64,7 @@
 																	placeholder="Room" required="required"></div>
 														</div>
 														<div><button class="booking_button trans_200">Book Now</button>
-														</div>
-													</div>
+														</div>											</div>
 												</form>
 											</div>
 										</div>
