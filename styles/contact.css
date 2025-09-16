@@ -71,7 +71,7 @@ p a
 	display: inline;
 	position: relative;
 	color: inherit;
-	border-bottom: solid 1px #ffa07f;
+	border-bottom: solid 1px #FF6347;
 	-webkit-transition: all 200ms ease;
 	-moz-transition: all 200ms ease;
 	-ms-transition: all 200ms ease;
@@ -105,7 +105,7 @@ p a:active
 p a:hover
 {
 	color: #FFFFFF;
-	background: #ffa07f;
+	background: #FF6347;
 }
 p a:hover::after
 {
@@ -113,7 +113,7 @@ p a:hover::after
 }
 ::selection
 {
-	background: rgba(255,163,123,1);
+	background: #FF6347;
 	color: #ffffff;
 }
 p::selection
@@ -154,7 +154,7 @@ button:active
 }
 .form-control
 {
-	color: #db5246;
+	color: #FF6347;
 }
 section
 {
@@ -295,7 +295,7 @@ section
 {
 	width: 152px;
 	height: 54px;
-	background: #ffa37b;
+	background: #FF6347;
 	text-align: center;
 	-webkit-transition: all 200ms ease;
 	-moz-transition: all 200ms ease;
@@ -391,13 +391,13 @@ section
 .main_nav ul li a:hover,
 .main_nav ul li.active a
 {
-	color: #ffa37b;
+	color: #FF6347;
 }
 .book_button
 {
 	width: 152px;
 	height: 54px;
-	background: #ffa37b;
+	background: #FF6347;
 	margin-left: 45px;
 	text-align: center;
 	-webkit-transition: all 200ms ease;
@@ -412,7 +412,7 @@ section
 }
 .book_button:hover a
 {
-	color: #ffa37b;
+	color: #FF6347;
 }
 .book_button a
 {
@@ -428,7 +428,7 @@ section
 {
 	width: 190px;
 	height: 54px;
-	background: #ffa37b;
+	background: #FF6347;
 	margin-left: 14px;
 }
 .header_phone span
@@ -441,7 +441,7 @@ section
 .header_phone span::selection
 {
 	background: #ffffff;
-	color: #ffa37b;
+	color: #FF6347;
 }
 .hamburger
 {
@@ -461,7 +461,7 @@ section
 }
 .hamburger:hover i
 {
-	color: #ffa37b;
+	color: #FF6347;
 }
 
 
@@ -506,7 +506,7 @@ section
 }
 .menu_close:hover i
 {
-	color: #ffa37b;
+	color: #FF6347;
 }
 .menu_nav ul li:not(:last-of-type)
 {
@@ -521,7 +521,7 @@ section
 }
 .menu_nav ul li a:hover
 {
-	color: #ffa37b;
+	color: #FF6347;
 }
 .menu_nav ul li a span
 {
@@ -564,11 +564,11 @@ section
 }
 .menu_book a:hover
 {
-	color: #ffa37b;
+	color: #FF6347;
 }
 .menu_book a:hover::after
 {
-	background: #ffa37b;
+	background: #FF6347;
 }
 .menu_phone
 {
@@ -822,7 +822,7 @@ input[type=number]::-webkit-outer-spin-button
 	margin-top: 31px;
 	width: 152px;
 	height: 54px;
-	background: #ffa37b;
+	background: #FF6347;
 	border: none;
 	outline: none;
 	cursor: pointer;

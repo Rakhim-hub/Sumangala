@@ -1,202 +1,420 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<title>Contact</title>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="description" content="The River template project">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" type="text/css" href="styles/bootstrap-4.1.2/bootstrap.min.css">
-<link href="plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
-<link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.3.4/owl.carousel.css">
-<link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.3.4/owl.theme.default.css">
-<link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.3.4/animate.css">
-<link href="plugins/jquery-datepicker/jquery-ui.css" rel="stylesheet" type="text/css">
-<link rel="stylesheet" type="text/css" href="styles/contact.css">
-<link rel="stylesheet" type="text/css" href="styles/contact_responsive.css">
+	<title>Contact</title>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="description" content="The River template project">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="styles/bootstrap-4.1.2/bootstrap.min.css">
+	<link href="plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+	<link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.3.4/owl.carousel.css">
+	<link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.3.4/owl.theme.default.css">
+	<link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.3.4/animate.css">
+	<link href="plugins/jquery-datepicker/jquery-ui.css" rel="stylesheet" type="text/css">
+	<link rel="stylesheet" type="text/css" href="styles/contact.css">
+	<link rel="stylesheet" type="text/css" href="styles/contact_responsive.css">
+	<!-- AOS CSS -->
+ <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Oleo+Script&family=Lobster&display=swap" rel="stylesheet">
+ <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <style>
+	.home{
+		height:400px;
+	}
+	.home_title{
+		font-size: 40px;
+  color: white;
+  line-height: 50px;
+  margin-bottom: 6px;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+	}
+	.home-sub{
+		position: relative;
+  display: inline-block;
+  color: white;
+  font-size: 16px;
+ font-weight:600;
+  text-shadow: 4px 4px 10px white;
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+	}
+		p a
+{
+
+	border-bottom: none !important;
+	
+}/* Small screen ke liye padding kam karne ke liye media query */
+@media (max-width: 768px) {
+  .contact_content {
+    padding-top: 40px;
+    padding-bottom: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact_content {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+}
+  </style>
 </head>
+
 <body>
 
-<div class="super_container">
-	
-	<!-- Header -->
+	<div class="super_container">
+
+		<!-- Header -->
 
 		<?php
 		include 'includes/functions.inc.php';
 		renderHeader();
 		?>
 
-	<!-- Home -->
+		<script>
+	AOS.init({
+		duration: 1200,   // Animation duration (in ms)
+		once: true        // Only animate once on scroll
+		});
+	</script>
 
-	<div class="home">
-		<div class="background_image" style="background-image:url(images/contact.jpg)"></div>
-		<div class="home_container">
-			<div class="container">
-				<div class="row">
-					<div class="col">
-						<div class="home_content text-center">
-							<div class="home_title">Contact</div>
-							<div class="booking_form_container">
-								<form action="#" class="booking_form" id="booking_form">
-									<div class="d-flex flex-xl-row flex-column align-items-start justify-content-start">
-										<div class="booking_input_container d-flex flex-row align-items-start justify-content-start flex-wrap">
-											<div><input type="text" class="datepicker booking_input booking_input_a booking_in" placeholder="Check in" required="required"></div>
-											<div><input type="text" class="datepicker booking_input booking_input_a booking_out" placeholder="Check out" required="required"></div>
-											<div><input type="number" class="booking_input booking_input_b" placeholder="Children" required="required"></div>
-											<div><input type="number" class="booking_input booking_input_b" placeholder="Room" required="required"></div>
-										</div>
-										<div><button class="booking_button trans_200">Book Now</button></div>
-									</div>
-								</form>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
+		<!-- Home -->
 
-	<!-- Contact -->
-
-	<div class="contact">
-		<div class="container">
-			<div class="row">
-				
-				<!-- Contact Content -->
-				<div class="col-lg-6">
-					<div class="contact_content">
-						<div class="contact_title"><h2>Get in touch</h2></div>
-						<div class="contact_list">
-							<ul>
-								<li>Main Str, no 253, New York, NY</li>
-								<li>+546 990221 123</li>
-								<li>music@contact.com</li>
-							</ul>
-						</div>
-						<div class="contact_form_container">
-							<form action="#" class="contact_form" id="contact_form">
-								<div class="row">
-									<div class="col-md-6 input_container">
-										<input type="text" class="contact_input" placeholder="Your name" required="required">
-									</div>
-									<div class="col-md-6 input_container">
-										<input type="email" class="contact_input" placeholder="Your email address" required="required">
-									</div>
-								</div>
-								<div class="input_container"><input type="text" class="contact_input" placeholder="Subject"></div>
-								<div class="input_container"><textarea class="contact_input contact_textarea" placeholder="Message" required="required"></textarea></div>
-								<button class="contact_button">Send</button>
-							</form>
-						</div>
-					</div>
-				</div>
-
-				<!-- Google Map -->
-				<div class="col-xl-5 col-lg-6 offset-xl-1">
-					<div class="contact_map">
-
-						<!-- Google Map -->
-		
-						<div class="map">
-							<div id="google_map" class="google_map">
-								<div class="map_container">
-									<div id="map"></div>
+		<div class="home">
+			<div class="background_image" style="background-image:url(./images/img2/gallery2.jpg)"></div>
+			<div class="home_container">
+				<div class="container">
+					<div class="row">
+						<div class="col">
+							<div class="home_content text-center">
+								
+								<div class="home-sub"> Home / Contact</div>
+								<div class="home_title">Contact us</div>
+								<div class="booking_form_container">
 								</div>
 							</div>
 						</div>
-
 					</div>
 				</div>
-
 			</div>
 		</div>
-	</div>
 
-	<!-- Footer -->
+ <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+    }
 
-	<footer class="footer">
-		<div class="footer_content">
-			<div class="container">
-				<div class="row">
-					<div class="col">
-						<div class="footer_logo_container text-center">
-							<div class="footer_logo">
-								<a href="#"></a>
-								<div>The River</div>
-								<div>since 1945</div>
+    .contact-section {
+      display: flex;
+      justify-content: space-between;
+      padding: 60px 100px;
+      background: #fefefe;
+    }
+
+    .contact-info {
+      max-width: 40%;
+	    margin:0px!important;
+    }
+
+    .contact-info h4 {
+      color: #c49158;
+      letter-spacing: 2px;
+      font-size: 14px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+	  
+    }
+
+    .contact-info h2 {
+      font-size: 36px;
+      line-height: 1.3;
+      font-weight: 500;
+      margin-bottom: 30px;
+      color: #111;
+	    font-family: "Bitter", serif;
+    }
+	
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 20px;
+    }
+
+    .contact-item i {
+      font-size: 22px;
+      margin-right: 15px;
+      color: #c49158;
+      margin-top: 5px;
+    }
+
+    .contact-item p {
+      margin: 0;
+      color: #000;
+      font-size: 16px;
+    }
+
+    .contact-form {
+      background: #fafafa;
+      padding: 40px;
+      border-radius: 5px;
+      width: 55%;
+    }
+
+    .form-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    .form-row input,
+    .form-row select,
+    .form-row textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 3px;
+      font-size: 14px;
+      background: #fff;
+      resize: vertical;
+    }
+
+    .form-row textarea {
+      height: 120px;
+    }
+
+    .form-row button {
+      background: transparent;
+      border: 1px solid #ff970d;
+      padding: 12px 30px;
+      color: #111;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .form-row button:hover {
+      background: #0a284a;
+      color: #fff;
+    }
+	.contact-info {
+  max-width: 500px;
+  margin: auto;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.contact-info h4 {
+  color: #ff970d;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 14px;
+}
+
+.contact-info h2 {
+  font-size: 32px;
+  margin: 10px 0 30px;
+  line-height: 1.3;
+  font-weight: 600;
+  font-size: 50px;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.contact-item i {
+  font-size: 20px;
+  color: #fff;
+  background: #ff970d;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.contact-item small {
+  display: block;
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  font-weight: bold;
+    font-family: "Bitter", serif;
+	
+}
+
+.contact-item p {
+  margin: 0;
+  font-size: 18px;
+  color: #000;
+  font-family: "Bitter", serif;
+  margin-top: 0px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .contact-section {
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px 20px;
+  }
+  
+  .contact-info h2 {
+    font-size: 28px;
+  }
+  
+  .form-row {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .form-row input,
+  .form-row select {
+    width: 100%;
+  }
+   .contact-form {
+    padding: 20px;
+	width:100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-info h2 {
+    font-size: 24px;
+  }
+  
+  .contact-item {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .contact-form {
+    padding: 20px;
+	width:100%;
+  }
+}
+  </style>
+</head>
+<body>
+
+<div class="contact-section">
+<div class="contact-info">
+  <h4>CONTACT WITH US</h4>
+  <h2>To Know More <br>About Our Hotel</h2>
+
+  <div class="contact-item">
+    <i class="fas fa-phone"></i>
+    <div>
+      <small>Phone Number</small>
+      <p>+91 9794725005</p>
+    </div>
+  </div>
+
+  <div class="contact-item">
+    <i class="fas fa-envelope"></i>
+    <div>
+      <small>Email Address</small>
+      <p>sumangalahotel@gmail.com</p>
+    </div>
+  </div>
+
+  <div class="contact-item">
+    <i class="fas fa-map-marker-alt"></i>
+    <div>
+      <small>Hotel Location</small>
+      <p>Kushmaha In Front Of CMO Office,<br>Darshan Nagar Medical College, Ayodhya 224123</p>
+    </div>
+  </div>
+</div>
+
+
+
+  <!-- Right Form -->
+  <div class="contact-form">
+    <form>
+      <div class="form-row">
+        <input type="text" placeholder="First Name" required>
+        <input type="text" placeholder="Last Name" required>
+      </div>
+
+      <div class="form-row">
+        <input type="text" placeholder="Phone Number" required>
+        <input type="email" placeholder="Your Email" required>
+      </div>
+
+      <div class="form-row">
+        <select required>
+          <option value="">Select</option>
+          <option>Booking Inquiry</option>
+          <option>Feedback</option>
+          <option>Others</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <textarea placeholder="Send Message" required></textarea>
+      </div>
+
+      <div class="form-row">
+        <button type="submit">Send Message</button>
+      </div>
+    </form>
+  </div>
+</div>
+	<!-- Google Map -->
+			<div class="col-xl-12 col-lg-12 offset-xl-1" data-aos="fade-left" data-aos-delay="400">
+				<div class="contact_map">
+					<div class="map">
+						<div id="google_map" class="google_map">
+							<div class="map_container" style="height:550px; width:85vw; ">
+								<iframe
+									src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3562.6391198828114!2d82.19576397879406!3d26.755890006862337!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399a090070a5ee79%3A0xee0072bc1bbd35b6!2sSumangala%20Hotel%20%26%20Restaurant!5e0!3m2!1sen!2sin!4v1748609642767!5m2!1sen!2sin"
+									width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+									referrerpolicy="no-referrer-when-downgrade">
+								</iframe>
 							</div>
 						</div>
 					</div>
 				</div>
-				<div class="row footer_row">
-					
-					<!-- Address -->
-					<div class="col-lg-3">
-						<div class="footer_title">Our Address</div>
-						<div class="footer_list">
-							<ul>
-								<li>Beach Str. 345</li>
-								<li>67559 Miami</li>
-								<li>USA</li>
-							</ul>
-						</div>
-					</div>
-
-					<!-- Reservations -->
-					<div class="col-lg-3">
-						<div class="footer_title">Reservations</div>
-						<div class="footer_list">
-							<ul>
-								<li>Tel: 345 5667 889</li>
-								<li>Fax; 6783 4567 889</li>
-								<li>reservations@hotelriver.com</li>
-							</ul>
-						</div>
-					</div>
-
-					<!-- Newsletter -->
-					<div class="col-lg-3">
-						<div class="footer_title">Newsletter</div>
-						<div class="newsletter_container">
-							<form action="#" class="newsletter_form" id="newsletter_form">
-								<input type="email" class="newsletter_input" placeholder="Your email address" required="required">
-								<button class="newsletter_button">Subscribe</button>
-							</form>
-						</div>
-					</div>
-
-					<!-- Footer images -->
-					<div class="col-lg-3">
-						<div class="certificates d-flex flex-row align-items-start justify-content-lg-between justify-content-start flex-lg-nowrap flex-wrap">
-							<div class="cert"><img src="images/cert_1.png" alt=""></div>
-							<div class="cert"><img src="images/cert_2.png" alt=""></div>
-						</div>
-					</div>
-				</div>
 			</div>
-		</div>
-		<div class="copyright">
-<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="fa fa-heart-o" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-</div>
-	</footer>
-</div>
 
-<script src="js/jquery-3.3.1.min.js"></script>
-<script src="styles/bootstrap-4.1.2/popper.js"></script>
-<script src="styles/bootstrap-4.1.2/bootstrap.min.js"></script>
-<script src="plugins/greensock/TweenMax.min.js"></script>
-<script src="plugins/greensock/TimelineMax.min.js"></script>
-<script src="plugins/scrollmagic/ScrollMagic.min.js"></script>
-<script src="plugins/greensock/animation.gsap.min.js"></script>
-<script src="plugins/greensock/ScrollToPlugin.min.js"></script>
-<script src="plugins/OwlCarousel2-2.3.4/owl.carousel.js"></script>
-<script src="plugins/easing/easing.js"></script>
-<script src="plugins/progressbar/progressbar.min.js"></script>
-<script src="plugins/parallax-js-master/parallax.min.js"></script>
-<script src="plugins/jquery-datepicker/jquery-ui.js"></script>
-<script src="https://maps.googleapis.com/maps/api/js?v=3.exp&key=AIzaSyCIwF204lFZg1y4kPSIhKaHEXMLYxxuMhA"></script>
-<script src="js/contact.js"></script>
+		<!-- Footer -->
+		<?php
+		renderFooter();
+		?>
+
+	</div>
+
+	<script src="js/jquery-3.3.1.min.js"></script>
+	<script src="styles/bootstrap-4.1.2/popper.js"></script>
+	<script src="styles/bootstrap-4.1.2/bootstrap.min.js"></script>
+	<script src="plugins/greensock/TweenMax.min.js"></script>
+	<script src="plugins/greensock/TimelineMax.min.js"></script>
+	<script src="plugins/scrollmagic/ScrollMagic.min.js"></script>
+	<script src="plugins/greensock/animation.gsap.min.js"></script>
+	<script src="plugins/greensock/ScrollToPlugin.min.js"></script>
+	<script src="plugins/OwlCarousel2-2.3.4/owl.carousel.js"></script>
+	<script src="plugins/easing/easing.js"></script>
+	<script src="plugins/progressbar/progressbar.min.js"></script>
+	<script src="plugins/parallax-js-master/parallax.min.js"></script>
+	<script src="plugins/jquery-datepicker/jquery-ui.js"></script>
+	<script src="https://maps.googleapis.com/maps/api/js?v=3.exp&key=AIzaSyCIwF204lFZg1y4kPSIhKaHEXMLYxxuMhA"></script>
+	<script src="js/contact.js"></script>
 </body>
+
 </html>

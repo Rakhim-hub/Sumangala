@@ -38,6 +38,7 @@
 	-webkit-font-smoothing: antialiased;
 	-webkit-text-shadow: rgba(0,0,0,.01) 0 0 1px;
 	text-shadow: rgba(0,0,0,.01) 0 0 1px;
+	
 }
 body
 {
@@ -46,6 +47,7 @@ body
 	font-weight: 400;
 	background: #FFFFFF;
 	color: #a5a5a5;
+	 overflow-x: hidden;
 }
 div
 {
@@ -76,7 +78,7 @@ p a
 	display: inline;
 	position: relative;
 	color: inherit;
-	border-bottom: solid 1px #ffa07f;
+
 	-webkit-transition: all 200ms ease;
 	-moz-transition: all 200ms ease;
 	-ms-transition: all 200ms ease;
@@ -105,12 +107,12 @@ a, a:hover, a:visited, a:active, a:link
 p a:active
 {
 	position: relative;
-	color: #FF6347;
+	color: #ff5e00;
 }
 p a:hover
 {
 	color: #FFFFFF;
-	background: #ffa07f;
+	background: #ff5e00;
 }
 p a:hover::after
 {
@@ -118,7 +120,7 @@ p a:hover::after
 }
 ::selection
 {
-	background: rgba(255,163,123,1);
+	background: #ff5e00;
 	color: #ffffff;
 }
 h1{font-size: 48px;}
@@ -146,7 +148,7 @@ button:active
 }
 .form-control
 {
-	color: #db5246;
+	color: #ff5e00;
 }
 section
 {
@@ -318,8 +320,7 @@ section
 }
 .logo
 {
-	width: 200px;
-	height: 200px;
+
 }
 .logo a
 {
@@ -342,13 +343,13 @@ section
 .main_nav ul li a:hover,
 .main_nav ul li.active a
 {
-	color: #ffa37b;
+	color: #ff5e00;
 }
 .book_button
 {
 	width: 152px;
 	height: 54px;
-	background: #ffa37b;
+	background: #ff5e00;
 	margin-left: 45px;
 	text-align: center;
 	-webkit-transition: all 200ms ease;
@@ -363,7 +364,7 @@ section
 }
 .book_button:hover a
 {
-	color: #ffa37b;
+	color: #ff5e00;
 }
 .book_button a
 {
@@ -379,7 +380,7 @@ section
 {
 	width: 190px;
 	height: 54px;
-	background: #ffa37b;
+	background: #ff5e00;
 	margin-left: 14px;
 }
 .header_phone span
@@ -392,18 +393,18 @@ section
 .header_phone span::selection
 {
 	background: #ffffff;
-	color: #ffa37b;
+	color: #ff5e00;
 }
 .hamburger
 {
 	display: none;
-	margin-left: 25px;
+	margin-left: 5px;
 	cursor: pointer;
 }
 .hamburger i
 {
 	font-size: 24px;
-	color: #ffffff;
+	color: black;
 	-webkit-transition: all 200ms ease;
 	-moz-transition: all 200ms ease;
 	-ms-transition: all 200ms ease;
@@ -412,7 +413,7 @@ section
 }
 .hamburger:hover i
 {
-	color: #ffa37b;
+	color: #ff5e00;
 }
 
 /*********************************
@@ -456,7 +457,7 @@ section
 }
 .menu_close:hover i
 {
-	color: #ffa37b;
+	color: #ff5e00;
 }
 .menu_nav ul li:not(:last-of-type)
 {
@@ -471,7 +472,7 @@ section
 }
 .menu_nav ul li a:hover
 {
-	color: #ffa37b;
+	color: #ff5e00;
 }
 .menu_nav ul li a span
 {
@@ -514,11 +515,11 @@ section
 }
 .menu_book a:hover
 {
-	color: #ffa37b;
+	color: #ff5e00;
 }
 .menu_book a:hover::after
 {
-	background: #ffa37b;
+	background: #ff5e00;
 }
 .menu_phone
 {
@@ -582,10 +583,7 @@ section
 {
 	background: #000000;
 }
-.home_slider .background_image
-{
-	opacity: 0.5;
-}
+
 .home_container
 {
 	position: absolute;
@@ -749,7 +747,7 @@ input[type=number]::-webkit-outer-spin-button
 .icon_box:hover .svg rect,
 .icon_box:hover .svg polygon
 {
-	fill: #ffa37b;
+	fill: #ff5e00;
 }
 .icon_box_title
 {
@@ -793,7 +791,7 @@ input[type=number]::-webkit-outer-spin-button
 {
 	background: #ffffff;
 	padding-top: 107px;
-	padding-bottom: 104px;
+	padding-bottom: 10px !important;
 }
 .about_text
 {
@@ -813,7 +811,7 @@ input[type=number]::-webkit-outer-spin-button
 .testimonials
 {
 	padding-top: 117px;
-	padding-bottom: 114px;
+	padding-bottom: 10px !important;
 }
 .testimonials_overlay
 {
@@ -873,7 +871,7 @@ input[type=number]::-webkit-outer-spin-button
 }
 .testimonial_title a:hover
 {
-	color: #ffa37b;
+	color: #ff5e00;
 }
 .testimonial_text
 {
@@ -904,7 +902,7 @@ input[type=number]::-webkit-outer-spin-button
 }
 .testimonial_author a:hover
 {
-	color: #ffa37b;
+	color: #ff5e00;
 }
 
 /*********************************
@@ -950,7 +948,7 @@ input[type=number]::-webkit-outer-spin-button
 	left: 15px;
 	width: calc(100% - 30px);
 	height: 65px;
-	background: #ffa37b;
+	background: #ff5e00;
 	text-align: center;
 }
 .booking_link a
@@ -1015,7 +1013,7 @@ input[type=number]::-webkit-outer-spin-button
 {
 	width: 116px;
 	height: 26px;
-	background: #ffa37b;
+	background: #ff5e00;
 	text-align: center;
 }
 .blog_date a
@@ -1040,6 +1038,6 @@ input[type=number]::-webkit-outer-spin-button
 }
 .blog_title a:hover
 {
-	color: #ffa37b;
+	color: #ff5e00;
 }
 

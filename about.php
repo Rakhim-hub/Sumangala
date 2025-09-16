@@ -15,12 +15,60 @@
 	<link href="plugins/jquery-datepicker/jquery-ui.css" rel="stylesheet" type="text/css">
 	<link rel="stylesheet" type="text/css" href="styles/about.css">
 	<link rel="stylesheet" type="text/css" href="styles/about_responsive.css">
+	<!-- AOS CSS -->
+ <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+ 
+
+	<!-- Owl Carousel CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+<link href="https://fonts.googleapis.com/css2?family=Oleo+Script&family=Lobster&display=swap" rel="stylesheet">
+
+ <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+	.home{
+		height:400px;
+	}
+	.home_title{
+		font-size: 40px;
+  color: white;
+  line-height: 50px;
+  margin-bottom: 6px;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+	}
+	.home-sub{
+		position: relative;
+  display: inline-block;
+  color: white;
+  font-size: 16px;
+ font-weight:600;
+  text-shadow: 4px 4px 10px white;
+  -webkit-transition: all 500ms ease;
+  transition: all 500ms ease;
+	}
+	p a
+{
+
+	border-bottom: none !important;
+	
+}
+  </style>
 </head>
 
 <body>
 
-	<div class="super_container">
+<script>
+	AOS.init({
+		duration: 1200,   // Animation duration (in ms)
+		once: true        // Only animate once on scroll
+		});
+	</script>
 
+	<div class="super_container">
 		<!-- Header -->
 
 		<?php
@@ -31,33 +79,16 @@
 		<!-- Home -->
 
 		<div class="home">
-			<div class="background_image" style="background-image:url(images/about.jpg)"></div>
+			<div class="background_image" style="background-image:url(./images/rammandir.jpg)"></div>
 			<div class="home_container">
 				<div class="container">
 					<div class="row">
 						<div class="col">
 							<div class="home_content text-center">
+								
+								<div class="home-sub"> Home / About Us</div>
 								<div class="home_title">About us</div>
 								<div class="booking_form_container">
-									<form action="#" class="booking_form" id="booking_form">
-										<div
-											class="d-flex flex-xl-row flex-column align-items-start justify-content-start">
-											<div
-												class="booking_input_container d-flex flex-row align-items-start justify-content-start flex-wrap">
-												<div><input type="text"
-														class="datepicker booking_input booking_input_a booking_in"
-														placeholder="Check in" required="required"></div>
-												<div><input type="text"
-														class="datepicker booking_input booking_input_a booking_out"
-														placeholder="Check out" required="required"></div>
-												<div><input type="number" class="booking_input booking_input_b"
-														placeholder="Children" required="required"></div>
-												<div><input type="number" class="booking_input booking_input_b"
-														placeholder="Room" required="required"></div>
-											</div>
-											<div><button class="booking_button trans_200">Book Now</button></div>
-										</div>
-									</form>
 								</div>
 							</div>
 						</div>
@@ -69,328 +100,223 @@
 		<!-- About -->
 
 		<style>
-			.about-gallery {
-				flex: 1 1 45%;
-				display: grid;
-				gap: 10px;
-				grid-template-columns: repeat(2, 1fr);
-				max-width: 500px;
-				/* Set based on your layout */
-				margin-top: -70px;
-				grid-auto-rows: 150px;
+			.about-section {
+  padding: 60px 20px;
+  background-color: #fff;
+}
 
-			}
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
 
-			.about-gallery-wrapper {
-				position: relative;
-				display: flex;
-				justify-content: center;
-				margin-top: 40px;
-			}
+.about-text {
+  flex: 1;
+  min-width: 300px;
+}
 
+.about-text h2 {
+  font-size: 32px;
+  color: #222;
+  white-space: nowrap; /* Make heading single line */
+  margin-bottom: 20px;
+}
 
-			.about-gallery img {
-				width: 100%;
-				height: 100%;
-				border-radius: 10px;
-				object-fit: cover;
-				box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-				display: block;
-				transition: transform 0.3s ease, box-shadow 0.3s ease;
-			}
+.about-text p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #444;
+}
 
-			.about-gallery img:hover {
-				transform: scale(1.03);
-				box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
-			}
+.about-image {
+  flex: 1;
+  min-width: 300px;
+  transition: transform 0.3s ease;
+}
 
-			@media (max-width: 768px) {
-				.about-gallery {
-					grid-template-columns: 1fr;
-				}
+.about-image img {
+  width: 100%;
+  height: 550px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1); /* Box shadow */
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
 
-				.about-gallery img {
-					height: 200px;
-				}
-			}
+.about-image img:hover {
+  transform: scale(1.03); /* Subtle zoom on hover */
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15); /* Stronger shadow on hover */
+}
 
-			/* Circular badge in center */
-			.experience-badge {
-				position: absolute;
-				top: 43%;
-				left: 50%;
-				transform: translate(-50%, -50%) rotate(-15deg);
-				background: #fff;
-				border: 3px solid #f07c3e;
-				border-radius: 50%;
-				width: 120px;
-				height: 120px;
-				display: flex;
-				align-items: center;
-				justify-content: center;
-				font-size: 11px;
-				color: #f07c3e;
-				font-weight: bold;
-				text-align: center;
-				box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
-			}
+  @media (max-width: 768px) {
+    .about-text h2 {
+      font-size: 24px; /* small screen ke liye font size chhota */
+      line-height: 1.3;
+      text-align: center; /* optional: center alignment for better appearance */
+    }
+  }
 
-			.experience-badge span {
-				font-size: 10px;
-				text-align: center;
-				font-weight: bold;
-				color: #ffa37b;
-				animation: rotateText 8s linear infinite;
-			}
-
-			/* Rotation animation */
-			@keyframes rotateText {
-				0% {
-					transform: rotate(0deg);
-				}
-
-				100% {
-					transform: rotate(360deg);
-				}
-			}
-
-			/*  */
+  @media (max-width: 480px) {
+    .about-text h2 {
+      font-size: 20px;
+    }
+  }
 		</style>
-		<div class="about">
-			<div class="container">
-				<div class="row">
-					<div class="col-lg-6">
-						<div class="about_title">
-							<h2> Sumangala Stay & Resturants, 10 years of excellence</h2>
-						</div>
-					</div>
-				</div>
-				<div class="row about_row">
 
-					<!-- About Content -->
-					<div class="col-lg-6">
-						<div class="about_content">
-							<div class="about_text">
-								<p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia
-									Curae; Suspendisse nec faucibus velit. Quisque eleifend orci ipsum, a bibendum lacus
-									suscipit sit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
-									posuere cubilia Curae; Suspendisse nec faucibus velit. Quisque eleifend orci ipsum,
-									a bibendum lacus suscipit sit. Vestibulum ante ipsum primis in faucibus orci luctus
-									et ultrices posuere cubilia Curae; Suspendisse nec faucibus velit.</p>
-							</div>
-							<div class="about_sig"><img src="images/sig.png" alt=""></div>
-						</div>
-					</div>
+		<!-- About Section -->
+<section class="about-section">
+  <div class="about-container">
+    <div class="about-text" data-aos="fade-left">
+      <h2>Sumangala Stay & Restaurants</h2>
+      <p>
+        One of the finest hotels in the holy city of Ayodhya, “Hotel Sumangala Stay and Restaurant” has carved a distinct identity with its quality hospitality and warm atmosphere. Established with a vision to offer comfortable, modern, and affordable accommodation, the hotel reflects the cultural essence and spiritual charm of Ayodhya. Located just 6.2 km from the revered Ram Mandir and 7.4 km from Faizabad Railway Station, it offers excellent accessibility for pilgrims and travelers alike.<br><br>
+        The on-site restaurant serves delicious continental, and vegetarian breakfast options to suit every palate. Positioned just 5 km from Ayodhya Airport, Hotel Sumangala Stay and Restaurant not only promises comfort but also provides a strategic location for exploring nearby attractions like Ram Janmabhoomi, Ghanta Ghar, Guptar Ghat, Gulab Bari Garden, and Company Garden.<br><br>
+        Whether you're here for a pilgrimage, family trip, or leisure visit, the hotel offers a home-like environment combined with professionalism and charm, making it a perfect choice in Ayodhya.
+      </p>
+    </div>
+    <div class="about-image" data-aos="fade-right">
+      <img src="images/ramjiimg.jpg" alt="Ramji_img" />
+    </div>
+  </div>
+</section>
 
-					<!-- About Images -->
-					<div class="about-gallery">
-						<img src="images/booking.jpg" alt="" />
-						<img src="images/booking_1.jpg" alt="" />
-						<img src="images/booking_2.jpg" alt="" />
-						<img src="images/booking_3.jpg" alt="" />
-						<!-- Circular Badge -->
-						<div class="experience-badge">
-							<span>30 YEARS OF EXPERIENCE</span>
-						</div>
-					</div>
+				
+				<!-- Circular Badge -->
+				<!-- <div class="experience-badge" data-aos="fade-up" data-aos-delay="700">
+					<span>Start from 2025 April</span>
 				</div>
 			</div>
 		</div>
+	</div>
+</div> -->
 
-		<!-- Split Section Right -->
 
-		<div class="split_section_right container_custom">
-			<div class="container">
-				<div class="row row-xl-eq-height">
+	<!-- CSS -->
+<style>
+  .stats-section {
+    padding: 40px 0;
+    background: #f7f7f7;
+    text-align: center;
+  }
 
-					<div class="col-xl-6 order-xl-1 order-2">
-						<div class="split_section_image">
-							<div class="background_image" style="background-image:url(images/milestones.jpg)"></div>
-						</div>
-					</div>
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
 
-					<div class="col-xl-6 order-xl-2 order-1">
-						<div class="split_section_right_content">
-							<div class="split_section_title">
-								<h1>Luxury Resort</h1>
-							</div>
-							<div class="split_section_text">
-								<p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia
-									Curae; Suspendisse nec faucibus velit. Quisque eleifend orci ipsum, a bibendum lacus
-									suscipit sit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
-									posuere cubilia Curae; Suspendisse nec faucibus velit. Quisque eleifend orci ipsum,
-									a bibendum lacus suscipit sit. Vestibulum ante ipsum primis in faucibus orci luctus
-									et ultrices posuere cubilia Curae; Suspendisse nec faucibus velit. Quisque eleifend
-									orci.</p>
-							</div>
+  .stat-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 30px 40px;
+    border-radius: 10px;
+    width: 200px;
+    transition: transform 0.3s;
+  }
 
-							<!-- Milestones -->
-							<div
-								class="milestones_container d-flex flex-row align-items-start justify-content-start flex-wrap">
+  .stat-card:hover {
+    transform: translateY(-5px);
+  }
 
-								<!-- Milestone -->
-								<div class="milestone d-flex flex-row align-items-start justify-content-start">
-									<div class="milestone_content">
-										<div class="milestone_counter" data-end-value="45">0</div>
-										<div class="milestone_title">Rooms available</div>
-									</div>
-								</div>
+  .stat-card h2 {
+    font-size: 36px;
+    color: #ff5e00;
+    margin-bottom: 10px;
+  }
 
-								<!-- Milestone -->
-								<div class="milestone d-flex flex-row align-items-start justify-content-start">
-									<div class="milestone_content">
-										<div class="milestone_counter" data-end-value="21" data-sign-after="K">0</div>
-										<div class="milestone_title">Tourists this year</div>
-									</div>
-								</div>
+  .stat-card p {
+    font-size: 15px;
+    color: #555;
+	font-family: "Bitter", serif;
+ 
+  font-weight: bold;
+  
+  animation: zoomOutBottom 2s ease-out;
+  }
+</style>	
+    
+<!-- Milestones Section -->
+<section class="stats-section">
+  <div class="container">
+    <div class="stat-card" data-aos="fade-left">
+	<i class="fas fa-bed" style="font-size: 36px; color: #ff5e00;"></i>	
+	<h2 class="counter" data-target="16">0</h2>
+      <p>Rooms available</p>
+    </div>
+    <div class="stat-card" data-aos="fade-up">
+	<i class="fas fa-user-tie" style="font-size: 36px; color: #ff5e00;"></i>	
+      <h2 class="counter" data-target="40">0</h2>
+      <p>Hotel Staff</p>
+    </div>
+    <div class="stat-card" data-aos="fade-up">
+		<i class="fas fa-face-smile" style="font-size: 36px; color: #ff5e00;"></i>	
+      <h2 class="counter" data-target="500">0</h2>
+      <p>Happy Clients</p>
+    </div>
+   <div class="stat-card" data-aos="fade-right">
+  <i class="fas fa-clock" style="font-size: 36px; color: #ff5e00;"></i>	
+  <h2 class="counter" data-target="24">0</h2>
+  <p>Hours Support</p>
+</div>
 
-								<!-- Milestone -->
-								<div class="milestone d-flex flex-row align-items-start justify-content-start">
-									<div class="milestone_content">
-										<div class="milestone_counter" data-end-value="2">0</div>
-										<div class="milestone_title">Swimming pools</div>
-									</div>
-								</div>
+</div>
+</section>
 
-							</div>
-						</div>
-					</div>
 
-				</div>
-			</div>
-		</div>
 
-		<!-- Split Section Left -->
+<!-- JavaScript (place just before </body>) -->
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const counters = document.querySelectorAll('.counter');
 
-		<div class="split_section_left container_custom">
-			<div class="container">
-				<div class="row">
-					<div class="col-xl-6">
-						<div class="split_section_left_content">
-							<div class="split_section_title">
-								<h1>Wedding venue</h1>
-							</div>
-							<div class="split_section_text">
-								<p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia
-									Curae; Suspendisse nec faucibus velit. Quisque eleifend orci ipsum, a bibendum lacus
-									suscipit sit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
-									posuere cubilia Curae; Suspendisse nec faucibus velit. Quisque eleifend orci ipsum,
-									a bibendum lacus suscipit sit. Vestibulum ante ipsum primis in faucibus orci luctus
-									et ultrices posuere cubilia Curae; Suspendisse nec faucibus velit. Quisque eleifend
-									orci.</p>
-							</div>
+    counters.forEach(counter => {
+      const updateCount = () => {
+        const target = +counter.getAttribute('data-target');
+        const count = +counter.innerText;
+        const increment = target / 100;
 
-							<!-- Loaders -->
-							<div
-								class="loaders_container d-flex flex-row align-items-start justify-content-start flex-wrap">
+        if (count < target) {
+          counter.innerText = Math.ceil(count + increment);
+          setTimeout(updateCount, 15); // Adjust speed here
+        } else {
+          counter.innerText = target.toLocaleString();
+        }
+      };
 
-								<!-- Loader -->
-								<div class="loader_container text-center">
-									<div class="loader text-center" data-perc="0.9">
-										<div class="loader_content">
-											<div class="loader_title">Good Services</div>
-										</div>
-									</div>
-								</div>
+      updateCount();
+    });
+  });
+   const counters = document.querySelectorAll('.counter');
 
-								<!-- Loader -->
-								<div class="loader_container text-center">
-									<div class="loader text-center" data-perc="0.8">
-										<div class="loader_content">
-											<div class="loader_title">Tourists</div>
-										</div>
-									</div>
-								</div>
+  counters.forEach(counter => {
+    const updateCount = () => {
+      const target = +counter.getAttribute('data-target');
+      const count = +counter.innerText;
+      const speed = 200; // lower = faster
 
-								<!-- Loader -->
-								<div class="loader_container text-center">
-									<div class="loader text-center" data-perc="1.0">
-										<div class="loader_content">
-											<div class="loader_title">Satisfaction</div>
-										</div>
-									</div>
-								</div>
+      const increment = target / speed;
 
-							</div>
-						</div>
-					</div>
+      if(count < target) {
+        counter.innerText = Math.ceil(count + increment);
+        setTimeout(updateCount, 20);
+      } else {
+        counter.innerText = target;
+      }
+    };
 
-					<!-- Loaders Image -->
-					<div class="col-xl-6">
-						<div class="split_section_image split_section_left_image">
-							<div class="background_image" style="background-image:url(images/loaders.jpg)"></div>
-						</div>
-					</div>
+    updateCount();
+  });
+</script>
 
-				</div>
-			</div>
-		</div>
 
-		<!-- Testimonials -->
 
-		<div class="testimonials">
-			<div class="parallax_background parallax-window" data-parallax="scroll"
-				data-image-src="images/testimonials.jpg" data-speed="0.8"></div>
-			<div class="testimonials_overlay"></div>
-			<div class="container">
-				<div class="row">
-					<div class="col">
-						<div class="testimonials_slider_container">
-
-							<!-- Testimonials Slider -->
-							<div class="owl-carousel owl-theme test_slider">
-
-								<!-- Slide -->
-								<div class="test_slider_item text-center">
-									<div
-										class="rating rating_5 d-flex flex-row align-items-start justify-content-center">
-										<i></i><i></i><i></i><i></i><i></i>
-									</div>
-									<div class="testimonial_title"><a href="#">Perfect Stay</a></div>
-									<div class="testimonial_text">
-										<p>Etiam nec odio vestibulum est mattis effic iturut magna. Pellentesque sit
-											amet tellus blandit. Etiam nec odio vestibulum est mattis effic.</p>
-									</div>
-									<div class="testimonial_image"><img src="images/user_1.jpg" alt=""></div>
-									<div class="testimonial_author"><a href="#">Samantha Smith</a>, Greece</div>
-								</div>
-
-								<!-- Slide -->
-								<div class="test_slider_item text-center">
-									<div
-										class="rating rating_5 d-flex flex-row align-items-start justify-content-center">
-										<i></i><i></i><i></i><i></i><i></i>
-									</div>
-									<div class="testimonial_title"><a href="#">Nice place</a></div>
-									<div class="testimonial_text">
-										<p>Etiam nec odio vestibulum est mattis effic iturut magna. Pellentesque sit
-											amet tellus blandit. Etiam nec odio vestibulum est mattis effic.</p>
-									</div>
-									<div class="testimonial_image"><img src="images/user_2.jpg" alt=""></div>
-									<div class="testimonial_author"><a href="#">Michael Doe</a>, Italy</div>
-								</div>
-
-								<!-- Slide -->
-								<div class="test_slider_item text-center">
-									<div
-										class="rating rating_5 d-flex flex-row align-items-start justify-content-center">
-										<i></i><i></i><i></i><i></i><i></i>
-									</div>
-									<div class="testimonial_title"><a href="#">We loved it</a></div>
-									<div class="testimonial_text">
-										<p>Etiam nec odio vestibulum est mattis effic iturut magna. Pellentesque sit
-											amet tellus blandit. Etiam nec odio vestibulum est mattis effic.</p>
-									</div>
-									<div class="testimonial_image"><img src="images/user_3.jpg" alt=""></div>
-									<div class="testimonial_author"><a href="#">Luis Garcia</a>, Spain</div>
-								</div>
-
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
+		
 
 		<!-- Footer -->
 
